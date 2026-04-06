@@ -1,0 +1,9 @@
+AWS_REGION=us-east-1
+AWS_ACCESS_KEY_ID=access-key
+AWS_SECRET_ACCESS_KEY=secret-access-key
+DYNAMODB_COMPANIES_TABLE=company-table
+DYNAMODB_COMPANIES_ACCESS_TABLE=access-table
+DYNAMODB_SIMULATIONS_TABLE=simulations-table
+
+BEDROCK_MODEL_ID=us.anthropic.claude-haiku-4-5-20251001-v1:0
+APIFY_API_TOKEN=api-key

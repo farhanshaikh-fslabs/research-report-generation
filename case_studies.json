@@ -1,0 +1,170 @@
+[
+  {
+    "Case Study Name":"Gen AI powered Product Matching",
+    "Problem Statement":"Hazards Products classification\nComplex regulatory profiles with subtle differences\nManual classification is error-prone and non-scalable\nRequires large-scale processing of internal and external data\nContinuous retraining and platform integration needed\nCompliance risk in e-commerce returns & logistics",
+    "Solution":"RAG based Product matching\nAI-powered automation using LLMs for classification\nSupports ingestion of 100K+ items\/day\nReduces manual effort and ensures regulatory compliance\nSystem retrains on new data to improve over time\nSeamless integration into enterprise workflows\n",
+    "Key Services":"AI Models:\nGPT-4o-mini for generation\nintfloat\/multilingual-e5-large-instruct for embeddings\nInfra & Tools:\nAzure CosmosDB, Blob Storage, Azure AI Search\nPrompt Parsing & Classification\nRAG-based Classification Flow\nScalable Retrieval Architecture",
+    "Outcomes":"Reduced manual classification hours\nEnhanced compliance accuracy\nScalable to 100K+ products\/day\nSaves cost by matching products under 2 cent\/product\n"
+  },
+  {
+    "Case Study Name":"Gen AI based Random Assessment",
+    "Problem Statement":"Random Assessment Generation\nManual Assessment creation is repetitive and time-consuming\nDifficulty personalizing assessments for diverse learners\nDelayed feedback due to manual grading\nLack of fairness and contextual relevance",
+    "Solution":"RAG based Random Assessment Generation\n\nRAG-based LLM generates unique assessments from uploaded content\nRandomized, personalized questions for each attempt\nReal-time auto-evaluation and feedback\nSupports multiple departments with diverse course types\n",
+    "Key Services":"AI Model: Claude 3.5 Sonnet\nInfra & Tools:\nAWS Lambda, S3, DynamoDB\nReactJS frontend with FastAPI backend\nPrompt Parsing & Question Generation\nAutomated Evaluation & Reporting\nRAG-based Content Understanding\n",
+    "Outcomes":"Immediate and consistent results\nReduced instructor workload close to 50%\nIncreased fairness and engagement\n\n"
+  },
+  {
+    "Case Study Name":"\nGen AI powered Chemical Matching\n",
+    "Problem Statement":"Chemical Extraction and Matching\nManual extraction of chemical info from various document types\nHigh risk of errors and non-compliance\nDifficult to scale due to format complexity and domain jargon\nTime-consuming audits and data structuring\n",
+    "Solution":"Fine-Tuned Transformer for chemical extraction\n\nNER-based automation for extracting chemical names\nMaps names to CAS and regulatory list IDs\nStructures data for easy compliance tracking\n",
+    "Key Services":"AI Models:\nXLM-Roberta, SciSpacy en_ner_bc5cdr_md, Gliner\nInfra & Tools:\nAzure CosmosDB, AI Search, Blob Storage, Document Intelligence\nFlashText-based Chemical Matching\nStructured Output for Compliance Databases\n",
+    "Outcomes":"Consistent regulatory data\nScalable chemical intelligence\nReduced manual compliance time\nOverall audit effort by 30% (~1378 hours\/year saved)\n"
+  },
+  {
+    "Case Study Name":"GenAI Powered Marketing Orchestration Platform",
+    "Problem Statement":"Fragmented Marketing Execution & Inefficient Website Growth Analysis\nNo end-to-end platform to audit and strategize based on a business website\nDisconnected tools for ads, emails, social, SEO, and lead capture\nManual creative processes slow down execution and reduce scalability\nMissing insights on brand visibility, listings, UX, and conversion paths",
+    "Solution":"A modular AI platform that analyzes, plans, and executes tailored marketing strategies\nWebsite input triggers a collaborative multi-agent workflow\nEach AI agent handles a specific task: discovery, strategy, creative, audits, etc.\nOutputs a comprehensive, data-driven blueprint for digital growth\nScalable, fully automated, and brand-consistent execution",
+    "Key Services":"Discovery & Strategic Planning\n○  Identify business type, target audience, and market opportunities.\n○  Build a personalized growth game plan\nMulti-Channel Execution\n○ Generate SEM plans, social posts, ad creatives, emails, and landing pages\n○ Evaluate and enhance contact methods.\nAuditing, QA & Optimization, SEO, UX, and performance audits, Final optimization for better conversion, consistency, and ROI\n\n",
+    "Outcomes":"Unified marketing plan based on intelligent, agent-driven analysis\nFast, automated, and consistent media generation across formats\nEnhanced brand presence, lead generation, and campaign performance\nScalable strategy that adapts to evolving goals and market shifts\n"
+  },
+  {
+    "Case Study Name":"Gen AI powered Automobile Claim Analysis\n",
+    "Problem Statement":"Windshield Damage Detection\nManual visual inspection is slow and subjective\nInconsistent damage assessment due to varying image quality\nNo scalable standard across inspection teams-account assessment needed\n",
+    "Solution":"Fine-Tuned Multimodal LMM for Windshield Damage Detection\n\nFine-tuned multimodal models (LLaVA, Qwen, LLaMA) for vision-language tasks\nTrained on annotated windshield damage datasets\nAutomated, accurate, and standardized damage classificatione infra for the duration of test",
+    "Key Services":"AI Models: Llava 1.5 7B, Qwen 2.5 7B, Llama 3.2-vision 11B\nInfra & Tools:\nAWS S3, EC2, DynamoDB\nFastAPI backend\nMultimodal Fine-Tuning Pipeline\nInference API for Real-Time Damage Analysis\n",
+    "Outcomes":"24\/7 inspection availability\nReduced subjectivity in assessments\nBetter resource allocation in vehicle claims\nFalse positive rate less than 1 %\n"
+  },
+  {
+    "Case Study Name":"Q&A Chatbot",
+    "Problem Statement":"knowledge discoverability gap\nUsers are unable to find the approved answers to their queries.\nAs a result, they are reposting the same questions on the community-based knowledge sharing platform.\n",
+    "Solution":"Azure Q&A Chatbot\n\nChatbot created based on the Azure QnA framework \nIntegrated to the current knowledge sharing platform\nBuilt a pipeline which updates the knowledge base automatically and users get the approved responses for their queries without needing to raise them agai\n",
+    "Key Services":"Azure\nQnA Maker\nInfra & Tools:\nAWS EC2\nReactJS\nDRF Backend\n",
+    "Outcomes":"Identify the approved answers immediately\nReduced duplicate queries\nUnblocked users to meet their deadlines\n"
+  },
+  {
+    "Case Study Name":"Gen AI based Demand Forecast",
+    "Problem Statement":"Delayed Value Realization\nDifficulty forecasting weekly demand due to variability and data sparsity\nInaccurate forecasts lead to inefficiencies in inventory and supply chain\nManual approaches unable to capture seasonal trends and customer-level patterns\n",
+    "Solution":"Time Series demand forecasting\n\nHistorical data from client leveraged for training\nForecasts weekly & quarterly demand up to 2 years ahead\nHyperparameter tuning for accuracy and reliability\nResults exposed via REST API + HTML dashboard",
+    "Key Services":"AI Models:\nSARIMA (Seasonal ARIMA)\nARIMA (baseline comparison)\nAWS Services:\nAmazon S3 (data storage)\nAmazon EC2 \/ Lambda(training\/inference)\nAmazon RDS (relational DB)\nAmazon API Gateway (REST API)\n",
+    "Outcomes":"Accurate sales forecasts at customer and org level\nHTML dashboard for clear forecast visualization\nReduced inventory mismatch and streamlined operations efforts by 30%\n"
+  },
+  {
+    "Case Study Name":"FloTorch - GenAI Experimentation Accelerator\nOpenSource\n",
+    "Problem Statement":"Delayed GenAI Value Realization\nNumerous hyperparameter combinations at each stage of RAG pipeline\nManual iteration & potential for errors\nDifficult to measure performance, accuracy, and cost effectively\nSecure, in-account assessment needed\n",
+    "Solution":"FloTorch - GenAI Experiment Accelerator\n\nSingle-click setup in your AWS account\nSimple UI for evaluating 1000+ combinations\nMonths of experimentation reduced to hours\nComprehensive metrics: accuracy, performance, cost, safety\nServerless - only pay for the infra for the duration of test",
+    "Key Services":"AWS Bedrock\nInferencing\nKnowledge Bases\nGuardrails\nAWS SageMaker\nInferencing\nRagas Evaluation\nAWS Step Functions\nAWS Marketplace Installation",
+    "Outcomes":"Experimentation time reduced from months to hours\nZero costs - tool is open source & free to use\n"
+  },
+  {
+    "Case Study Name":"AI powered Unified Employment Platform",
+    "Problem Statement":"Automatic Resume extraction & Job description enhancer\nA  bi-directional job matching platform.\nEasy candidate onboarding with one click resume extraction\nNormalizing extracted features with in-house ontology\nEase of posting a job for employer by AI based job description enhancement\n",
+    "Solution":"Fine-tuned Small Language Model\nAI based resume parsing and feature extraction\nLeveraging SLM for normalizing extracted features to ontology\nFeatures like skills, certificates, job titles, education and specialization\nComprehensive metrics: accuracy, performance, cost, safety\nJob description enhancement using SLM for optimized SEO",
+    "Key Services":"Alibaba Cloud\nInferencing\nKnowledge Bases\nGuardrails\nAirflow\nModel Fine Tuning\nKubernetes based deployment\n",
+    "Outcomes":"User onboarding time reduced from hour to minutes\nBetter SEO and talent attraction for job portal\n"
+  },
+  {
+    "Case Study Name":"DevSecOps & DevOps Services For Serverless Architecture",
+    "Problem Statement":"Our client, a renowned global management consulting firm, serves as the trusted advisor to some of the world's leading businesses, governments, and institutions. They approached Fission Labs with a dual challenge: to establish a DevSecOps environment in the highly secure AWS US GovCloud and to implement DevOps services for building a serverless based product.",
+    "Solution":"Fission Labs stepped in to automate infrastructure deployment and configure CI\/CD pipelines using GitHub Actions for the serverless framework-based product. We also engineered logging and monitoring along with endpoint security system in AWS Gov Cloud.",
+    "Key Services":"Centralized logging and log monitoring\nProtection against ransomware, malware, and advanced threats\nOn-demand launch of serverless environments",
+    "Outcomes":"Efficient DevSecOps Platform\n\nStreamlined Serverless Environment Management"
+  },
+  {
+    "Case Study Name":"Hospital Management & Analytics Platform",
+    "Problem Statement":"Our client collaborates with top oncology experts, cancer research, and treatment institutions and sought Fission Labs' technical aid for the following tasks: developing an admin application with client\/domain\/avatar\/tenants and associated permissions, establishing and overseeing permissions for multiple users and user groups, and enhancing application performance by efficiently managing vast hospital\/avatar data sets.",
+    "Solution":"Fission Labs' team successfully developed and delivered two applications. The Analyst app facilitates experts with scorecards, reports, performance tracking, case prioritization, payment status, survey searching, analyst task sheets, and case tracking. Both Admins and Analysts use this app to manage daily activities and track cases. On the other hand, the Admin App serves as a centralized backend application, leveraging the Django framework, and caters to multiple internal applications. Its functionalities include designing dashboards, graphs, and analyzing numerous avatars and applications. Additionally, it manages the entire process from patient onboarding to generating final reports, incorporating opinions from experts and MDs.",
+    "Key Services":"The application dashboards enables the users\/the admin to perform feasible day to day operations.\n\nThe application enables in keeping complete track of patient onboarding to the report generations.\n\nThe application enables management & tracking of the Experts\/ MD’s handling cases..",
+    "Outcomes":"The platform operates day & day out as a tool for cancer diagnosis & oncologist assignment guide in USA & India.\n\nIt is tied up with multiple NGOs & organizations to ease up the cost & treatment solution."
+  },
+  {
+    "Case Study Name":"AI Based Object Volume Estimator",
+    "Problem Statement":"Our client who operates in the space of offering unique storage options to residents of multifamily properties, reached Fission Labs with an application requirement that would enable users to capture the volume of the object using mobile devices eliminating the need of any manual measurement.",
+    "Solution":"Fission Labs engineering team built an AI-based object volume estimation solution for our client in the storage industry. The application allows users to get the volume of an object just by capturing a 360-degree video of the object using any mobile device.",
+    "Key Services":"The volume estimation feature works across all platforms.\n\nThe estimations are not affected by change in lighting conditions.\n\nThe objects in the background are automatically detected and removed using several algorithms.",
+    "Outcomes":"The application offers an comprehensive photo inventory system, which provides users with a clear view of everything they've stored with the client.\n\nOn average, the users save 40% a month compared to traditional storage as they only pay for the space they need."
+  },
+  {
+    "Case Study Name":"Multi Device IoT Communication Platform",
+    "Problem Statement":"As the adoption of voice-based smart devices is increasing in households, the client was looking to provide a voice Interface to all the configured devices. An Android TV application, a Mobile application & a custom WiFi-enabled IR-emitting device to be used to communicate with the configured devices & to browse content on the TV.",
+    "Solution":"Fission Labs engineering team built a Voice integration service using cutting-edge cloud-based technologies. Our team utilized Amazon Alexa skills, Google Actions & Android TV to provide a voice-enabled multi-channel interface to interact with devices.",
+    "Key Services":"Multi channel communication between the user & the devices.\n\nDisambiguation in a multiple device environment through device prioritization.\n\nContext awareness for the user commands.",
+    "Outcomes":"Awarded investment of around 50M from Alibaba in series D.\n\nInsights provided, helped the client not only in user retention but also in increasing their user base exponentially to 120 million +.\n\nUser­ specific targeting for multiple business campaigns."
+  },
+  {
+    "Case Study Name":"Realtime Health Records Monitoring Platform",
+    "Problem Statement":"With the aim to identify & provide aid & nutrition to expecting mothers residing in low-level administrative levels, the client approached Fission Labs to help them build a large-scale m-health platform capable of data collection, client management, decision support, & behavior change communication.",
+    "Solution":"Fission Labs team delivered an Analytics platform that enables the client in identifying & in managing expecting mothers & infants health records in real-time for low administrative level communities, & countries.",
+    "Key Services":"Client is able to monitor the reports on the analytics dashboard in real-time.\nAd-Hoc data pulls & reports turn over time went from days to seconds.\nOur solutions for Paas, helped the client in strengthening the Government healthcare programs.",
+    "Outcomes":"1 Million+ expected mothers & infants getting support with the care platform.\n\n3000+ projects affiliated with the care platform."
+  },
+  {
+    "Case Study Name":"Fully Automated Managed Cloud Services Platform For Healthcare Industry",
+    "Problem Statement":"Our client - a digital enablement partner for the healthcare industry approached Fission Labs for technical assistance in implementing complex workflows to follow Hipaa\/Hitrust standards as well as managing & monitoring complex networks of real-time & periodic events\/triggers all across the cloud platforms.",
+    "Solution":"Fission Labs engineering team built fully automated managed services, managed security, and managed compliance platforms. The platform automatically detects and mitigates posture drifts when they occur in clients' accounts.",
+    "Key Services":"Offers 1000+ continuous AWS\/Azure compliance checks mapped to HIPAA\/HITRUST.\n\nOffer real-time monitoring of 1000+ AWS CloudWatch\/Azure Monitor data points.\n\nOffers full visibility into compliance posture via real-time dashboard, & automated remediation of 99% of compliance deviations.",
+    "Outcomes":"The platform automates HITRUST, HIPAA, and NIST 800-53 controls.\n\nReduces the cost, complexity, and timeline of HITRUST CSF certification by up to 50%.\n\nProvides inheritance of over 500 inheritable and partially inheritable HITRUST controls."
+  },
+  {
+    "Case Study Name":"Advertising Sales Automation & Workflow Platform",
+    "Problem Statement":"The client wants the local advertisers to be able to use advanced automated marketing technology just like the big brands who can afford the overhead of stitching together disparate systems.\n",
+    "Solution":"With “Configure, Control & Accelerate” as its core elements the Fission Labs team migrated a tightly coupled Code igniter PHP application to Angular Framework with a scalable & configurable Workflow system. This allowed the client to onboard new partners with different media offerings in a short span of time.\n\n",
+    "Key Services":"A data-rich interest engine that drives targeted results\n\nA powerful suite of planning tools to build plans that outperform the competition\n\nSeamless integration with all third-party products & O&O digital",
+    "Outcomes":"A configurable system that makes it economical for small advertisers to use advanced automated marketing technology.\n\nA system with the ability to efficiently manage the complexity of media sourced from a large number of disparate and ever-changing supply sources.\n\nA configurable workflow that enables companies to sell, execute, deliver, optimize, and report on a differentiated multi-channel solution."
+  },
+  {
+    "Case Study Name":"Fleet Tracking Portal",
+    "Problem Statement":"The client was looking for a technology partner to create a scalable, smart, and data-driven fleet tracking solution to monitor & cutdown illegal mining & transportation of natural resources.",
+    "Solution":"Fission Labs engineering team built a complete solution involving Vehicle Tracking with integrations to Way Bills, that helped the client track movement of mineral transporting vehicles.",
+    "Key Services":"Transit form generation\n\nVehicle tracking\n\nEntry\/Exit Alerts",
+    "Outcomes":"Successfully deployed infrastructure to track mining vehicles.\n\nSetup Command Control Centre to monitor vehicles.\n\nCurrently 100K+ registered devices are being tracked by the system."
+  },
+  {
+    "Case Study Name":"Pathology & Radiology E‑Learning Platform",
+    "Problem Statement":"The client approached Fission Labs to build a web-based platform for healthcare professionals to create and present a combination of whole slide images, radiology images, clinical images PDFs, and documents in a uniquely presentable way.\n",
+    "Solution":"Fission Labs built a single laboratory information system (LIS) embedded enterprise software solution, powered by best in class AI modules, that can be effectively used in clinical case management, remote consultation, education, & research.",
+    "Key Services":"The zero-footprint agnostic pathology & radiology viewers allow users the ability to browse cases.\n\nCreate, analyze, collaborate, and share, preclinical & clinical studies.\n\nEasy workflow for medical authors to custom develop their own books, chapters, or sections with interactive annotations.",
+    "Outcomes":"Operating as an open public library of whole slide images\n\n125 Terabyte of data\n\n40,000+ users in 180+ countries"
+  },
+  {
+    "Case Study Name":"AI-Powered Enterprise HRMS & Labour Analysis Platform\n",
+    "Problem Statement":"The client approached Fission Labs with a vision to upgrade its Enterprise HRMS and build a Quantum Labour Analysis platform to reskill the planet bridging the gap between supply and demand with respect to jobs, skills and profiles.",
+    "Solution":"Fission Lab's engineering team built a reliable and scalable HRMS & Labour Analysis Platform using cutting-edge cloud-based technology. Fission Labs utilized AI to automate this process, allowing platform subscribers to deconstruct employee profiles to identify emerging & critical skills in real-time.",
+    "Key Services":"AI-Driven Skill Assessment\n\nAdaptive Workforce Planning\n\nTargeted Learning & Development",
+    "Outcomes":"Client is able to serve multiple business requests within 24-48 hours, which helps speed up their sales cycle.\n\n400M records search has been brought down to just 15 seconds.\n\nOur solutions for PaaS, helped the client in acquiring multiple customers through integrations."
+  },
+  {
+    "Case Study Name":"Integrated Campaign Management Platform",
+    "Problem Statement":"The client acquired Fission Labs’ development services to scale up its campaign management platform’s capabilities and strengthen its backend services.\n\n",
+    "Solution":"Fission Labs engineering team enhanced the platform and delivered a machine learning enabled Demand-side Platform (DSP) to efficiently manage and handle the actions of the mobile advertisers and cross-channel Ad campaigners.\n",
+    "Key Services":"Integrated online campaign management platform with ML\n\nCross-device algorithm to recognize user actions\n\nProgrammatic & robust tracking system",
+    "Outcomes":"The overall project impacted the ROI by 65%.\n\nRobust tracking systems diminished physical human efforts by 95%.\n\nEase of handling of large data improved by 90%.\n\nGained fast user action capture rate up to 80%.\n\nError rates were drastically reduced by 100%.\n\nThe bidding function increased by 95%.\n\nThe client’s ROI increased by 60%.\n\nMachine run-time improved by 80%."
+  },
+  {
+    "Case Study Name":"IOT-Driven Fleet Management Platform",
+    "Problem Statement":"The client is a leading logistic service provider that wanted to revolutionize the industry with disruptive technological implementations for faster and more efficient operations.\n",
+    "Solution":"Fission Labs’ engineering team delivered a scalable, intelligent, and data-driven fleet management platform to deliver peak efficiency.\n\n",
+    "Key Services":"Capturing and storing all sensor data in an easily searchable database\n\nAutomating allocation of driver and vehicle pairings using an algorithm learning from past route performance to maximize route efficiency\n\nTracing driver, vehicle, trip start and trip ends to ensure complete accountability",
+    "Outcomes":"Prediction of pickup time and delivery time accuracy improved by 2X.\n\nReduction of costs incurred due to idling, lack of efficiency, resource underutilization.\n\nIdle time between trips decreased to a minimum by algorithmic assignment of tasks.\n\nReduced cases of fuel theft and pilferage across the fleet.\n\nImproved the time taken per trip by ensuring peak vehicle health at all times and forewarning drivers to avoid breakdowns."
+  },
+  {
+    "Case Study Name":"AI-Powered Workflow Management Platform",
+    "Problem Statement":"The client is a technology solution company that specializes in Data Entry Automation and Document AI to streamline operations and accounting for enterprises of all sizes. The client approached Fission Labs to create a solution that will enable small and medium businesses to do their accounting and tax filing at the click of a button.\n\n",
+    "Solution":"Fission Labs’ engineering team created a simplified workflow management platform that aids in completing daily accounting operations related to data entry and data sharing with all relevant parties.\n",
+    "Key Services":"Manage timeline for document curation process\n\nDocument curation process that supports multiple document sources such as FTP, S3, and S3\n\nRestricted accessibility based on defined user roles",
+    "Outcomes":"The curated platform is used as a service by Fin-Tech Companies.\n\nMinimized the human intervention in the calculation of service tax.\n\nSignificant increase in the employee’s productivity owing to the\n\nstreamlined workflow with different accessibility levels. Minimized human errors."
+  },
+  {
+    "Case Study Name":"Life Science Regulatory Platform",
+    "Problem Statement":"The client is a leading regulatory consulting firm, specializing in global medical device and IVD compliance. They not only help organizations in transitioning to new regulatory schemes but also work towards reducing process time. They ensure quality that meets global regulatory standards to obtain quick approvals.",
+    "Solution":"Fission Labs developed a Regulatory Compliance Management Platform specially designed to cater to the customers in the core medical device regulatory management. We worked with the client to develop compliance-focused regulatory results to serve their wide customer base. We helped them achieve greater efficiency & speed up the Medical Device FDA approval process with suite’s advanced report generation techniques.\n",
+    "Key Services":"Streamlined Medical Device Regulatory Processes\n\nHassle-free certification expiry management and monitoring\n\nSimplified digital interface\n\nSmooth and accelerated FDA approval process\n\nInnovative report generation techniques",
+    "Outcomes":"Over 17000 Device Companies are active on the platform.\n\nEfficiently tracked 13000+ Regulatory Certificates.\n\n100k+ devices placed in the market by the client company."
+  },
+  {
+    "Case Study Name":"Integrated TeleHealth Platform\n",
+    "Problem Statement":"The client approached Fission Labs to design and deliver a solution that will allow the efficient serving of remotely located or elderly patients or healthcare consultation seekers. They wanted a reliable solution for both patients and doctors to communicate effectively while being remote.\n\n",
+    "Solution":"Fission Labs engineering team built a reliable and scalable telehealth solution using cutting-edge cloud-based technologies, enabling essential Telemedicine practice functionality to individual practitioners and clinics.\n",
+    "Key Services":"Secured Sign Up & Logins for Admins, Doctors & Patients\n\nAddition & Assigning of Doctors to Branches\n\nVideo Consultation between Doctors & Patients",
+    "Outcomes":"Organized around business capabilities.\n\nBuilt using Microservices architecture.\n\nCan be owned and managed by a small team.\n\nHighly maintainable and testable platform."
+  }
+]

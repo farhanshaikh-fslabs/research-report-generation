@@ -1,0 +1,863 @@
+[
+    {
+        "id": "2166123",
+        "universalName": "fission-labs",
+        "linkedinUrl": "https://www.linkedin.com/company/fission-labs/",
+        "name": "Fission Labs",
+        "tagline": "Orchestrating Digital Transformation Through Innovation",
+        "website": "https://www.fissionlabs.com/?utm_source=linkedin&utm_medium=companypage",
+        "phone": {
+            "number": "+1 650 247 0404",
+            "extension": null
+        },
+        "logo": "https://media.licdn.com/dms/image/v2/C510BAQGVLtvcCuufxw/company-logo_400_400/company-logo_400_400/0/1630611905408/fission_labs_logo?e=1776902400&v=beta&t=ZtkTe5oWWsrKInOEozwXXZp5ioNZ7YF8mQQPotYUMwE",
+        "foundedOn": {
+            "month": null,
+            "year": 2008,
+            "day": null
+        },
+        "employeeCount": 398,
+        "employeeCountRange": {
+            "start": 201,
+            "end": 500
+        },
+        "followerCount": 33656,
+        "description": "Fission Labs is a software development company that offers businesses end-to-end technology solutions. With a team of experienced professionals, the company provides services such as product development, cloud engineering, big data analytics, DevOps consulting, and AI/ML solutions. Fission Labs is committed to delivering high-quality and scalable solutions to clients worldwide, using modern technologies and development methodologies such as Agile and Scrum. Headquartered in Sunnyvale, with development centers in Dallas & Hyderabad, Fission Labs has earned a reputation for customer satisfaction and workplace culture.",
+        "locations": [
+            {
+                "country": "US",
+                "city": "Sunnyvale",
+                "geographicArea": "CA",
+                "line1": "830 Stewart Dr",
+                "line2": null,
+                "postalCode": "94085",
+                "headquarter": true,
+                "description": null,
+                "parsed": {
+                    "text": "Sunnyvale, CA, United States",
+                    "countryCode": "US",
+                    "regionCode": null,
+                    "country": "United States",
+                    "countryFull": "United States of America",
+                    "state": "California",
+                    "city": "Sunnyvale"
+                }
+            },
+            {
+                "country": "US",
+                "city": "Lewisville",
+                "geographicArea": "Texas",
+                "line1": "2785 Rockbrook Dr",
+                "line2": null,
+                "postalCode": "75067",
+                "headquarter": false,
+                "description": null,
+                "parsed": {
+                    "text": "Lewisville, TX, United States",
+                    "countryCode": "US",
+                    "regionCode": null,
+                    "country": "United States",
+                    "countryFull": "United States of America",
+                    "state": "Texas",
+                    "city": "Lewisville"
+                }
+            },
+            {
+                "country": "IN",
+                "city": "Hyderabad",
+                "geographicArea": null,
+                "line1": null,
+                "line2": null,
+                "postalCode": "500033",
+                "headquarter": false,
+                "description": null,
+                "parsed": {
+                    "text": "Hyderābād, India",
+                    "countryCode": "IN",
+                    "regionCode": null,
+                    "country": "India",
+                    "countryFull": "India",
+                    "state": "Telangana",
+                    "city": "Hyderābād"
+                }
+            }
+        ],
+        "specialities": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Big Data",
+            "Responsive UI",
+            "Visualization",
+            "Mobile",
+            "Cloud",
+            "Scale",
+            "Automation",
+            "IOT",
+            "BOTs",
+            "Product development",
+            "mobile apps",
+            "Custom Application Development",
+            "Testing",
+            "Automation",
+            "Web Application Development"
+        ],
+        "industries": [
+            {
+                "id": "4",
+                "name": "Computer Software",
+                "urn": "urn:li:fsd_industry:4",
+                "title": "Software Development",
+                "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+            }
+        ],
+        "logos": [
+            {
+                "url": "https://media.licdn.com/dms/image/v2/C510BAQGVLtvcCuufxw/company-logo_400_400/company-logo_400_400/0/1630611905408/fission_labs_logo?e=1776902400&v=beta&t=ZtkTe5oWWsrKInOEozwXXZp5ioNZ7YF8mQQPotYUMwE",
+                "width": 400,
+                "height": 400,
+                "expiresAt": 1776902400000
+            },
+            {
+                "url": "https://media.licdn.com/dms/image/v2/C510BAQGVLtvcCuufxw/company-logo_200_200/company-logo_200_200/0/1630611905408/fission_labs_logo?e=1776902400&v=beta&t=Z3HF3IocZhkhT1Gw3AcgXXVSPcP3gcYcCfZt0F83SR8",
+                "width": 200,
+                "height": 200,
+                "expiresAt": 1776902400000
+            },
+            {
+                "url": "https://media.licdn.com/dms/image/v2/C510BAQGVLtvcCuufxw/company-logo_100_100/company-logo_100_100/0/1630611905408/fission_labs_logo?e=1776902400&v=beta&t=M3rRxNVsXchNnMHMt287K06DVvy7nMy6SeYteqTcffk",
+                "width": 100,
+                "height": 100,
+                "expiresAt": 1776902400000
+            }
+        ],
+        "backgroundCover": "https://media.licdn.com/dms/image/v2/C561BAQGWldWQlzfYQQ/company-background_10000/company-background_10000/0/1652154257377/fission_labs_cover?e=1775815200&v=beta&t=KqOkUA3gXHESPQ3sFMa5kwYpxmJXeu8qkZ-gI4L7ncs",
+        "backgroundCovers": [
+            {
+                "url": "https://media.licdn.com/dms/image/v2/C561BAQGWldWQlzfYQQ/company-background_10000/company-background_10000/0/1652154257377/fission_labs_cover?e=1775815200&v=beta&t=KqOkUA3gXHESPQ3sFMa5kwYpxmJXeu8qkZ-gI4L7ncs",
+                "width": 2256,
+                "height": 382,
+                "expiresAt": 1775815200000
+            },
+            {
+                "url": "https://media.licdn.com/dms/image/v2/C561BAQGWldWQlzfYQQ/company-background_400/company-background_400/0/1652154257377/fission_labs_cover?e=1775815200&v=beta&t=VaUgmyOqnblgELOl2XpJom2odvVOZstjTdo3Pjqv7m8",
+                "width": 400,
+                "height": 67,
+                "expiresAt": 1775815200000
+            },
+            {
+                "url": "https://media.licdn.com/dms/image/v2/C561BAQGWldWQlzfYQQ/company-background_200/company-background_200/0/1652154257377/fission_labs_cover?e=1775815200&v=beta&t=D-aVzmTEzPGP-JLR-g6mgtov4O8WBNFohqbtDMI14Dk",
+                "width": 200,
+                "height": 33,
+                "expiresAt": 1775815200000
+            }
+        ],
+        "active": true,
+        "jobSearchUrl": "https://www.linkedin.com/jobs/search?geoId=92000000&f_C=2166123",
+        "fundingData": null,
+        "pageVerified": true,
+        "announcement": null,
+        "pageType": "COMPANY",
+        "autoGenerated": false,
+        "callToActionUrl": "https://www.fissionlabs.com/?utm_source=linkedin&utm_medium=ctavisitwebsite",
+        "similarOrganizations": [
+            {
+                "id": "18246783",
+                "universalName": "deeplearningai",
+                "linkedinUrl": "https://www.linkedin.com/company/deeplearningai/",
+                "name": "DeepLearning.AI",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/C560BAQEHKffoI8RwIQ/company-logo_400_400/company-logo_400_400/0/1630672537710/deeplearningai_logo?e=1776902400&v=beta&t=k_DknFXgmJcgggv0oh4lZvCBe-V9xby6MgRtQDYxBNU",
+                "employeeCountRange": {
+                    "start": 11,
+                    "end": 50
+                },
+                "followerCount": 1338847,
+                "description": "DeepLearning.AI is making a world-class AI education accessible to people around the globe. DeepLearning.AI was founded by Andrew Ng, a global leader in AI. ",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQGditrGh_qYLA/company-background_10000/company-background_10000/0/1724801661041/deeplearningai_cover?e=1775815200&v=beta&t=-i2eu8XIlyZtVC2etJM8bCiWU7fE7T3yfNfNPYhpbTM",
+                "callToActionUrl": null
+            },
+            {
+                "id": "3185",
+                "universalName": "salesforce",
+                "linkedinUrl": "https://www.linkedin.com/company/salesforce/",
+                "name": "Salesforce",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/C560BAQHZ9xYomLW7zg/company-logo_400_400/company-logo_400_400/0/1630658255326/salesforce_logo?e=1776902400&v=beta&t=kDhYIGt6-dWNq403gtqMzbHS1eWrCwk_2PW31JWlg0Q",
+                "employeeCountRange": {
+                    "start": 10001,
+                    "end": null
+                },
+                "followerCount": 6429816,
+                "description": "We're the #1 AI CRM—where humans with agents drive customer success together with AI, data, and Customer 360 apps on one platform.\n\nPrivacy Statement: http://www.salesforce.com/company/privacy/",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQEKesW6-YqCCA/company-background_10000/B56ZxORScXGYAU-/0/1770839681971/salesforce_cover?e=1775815200&v=beta&t=vSlfZWnpRT4h5zX5p4FmWa4WH9IDSjFVZlmU26hdc-g",
+                "callToActionUrl": null
+            },
+            {
+                "id": "1666",
+                "universalName": "intuit",
+                "linkedinUrl": "https://www.linkedin.com/company/intuit/",
+                "name": "Intuit",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/C560BAQFTpF8uneqScw/company-logo_400_400/company-logo_400_400/0/1661446146222/intuit_logo?e=1776902400&v=beta&t=-mcO_V7G-nzulwMI_27nJg2JKssbu32Ywytq_PqAnJQ",
+                "employeeCountRange": {
+                    "start": 10001,
+                    "end": null
+                },
+                "followerCount": 993118,
+                "description": "Intuit is a global technology platform that helps our customers and communities overcome their most important financial challenges. Serving millions of customers worldwide with TurboTax, QuickBooks, Credit Karma and Mailchimp, we believe that everyone should have the opportunity to prosper and we work tirelessly to find new, innovative ways to deliver on this belief.\n\nWe encourage conversations on this page and will not delete comments that follow our terms of use. In order to keep this a safe community, the below posts may be removed: Repeated posts of the same content, spam or posts from fake accounts or profiles, offensive language or material, threats to others in the community, posts deliberately aimed to have a negative effect on the community or conversations. ",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQF3BtWSKM8MaA/company-background_10000/B56Zsurfc1HkAU-/0/1766014715929/intuit_cover?e=1775815200&v=beta&t=wpEcmdBSIu3abOyEJzlCrtoJimYL20Oeozw0eopP4eE",
+                "callToActionUrl": null
+            },
+            {
+                "id": "91342320",
+                "universalName": "langchain",
+                "linkedinUrl": "https://www.linkedin.com/company/langchain/",
+                "name": "LangChain",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D560BAQHPcIPJSkandA/company-logo_400_400/B56Zys8ORrIwAg-/0/1772427994524/langchain_logo?e=1776902400&v=beta&t=znLIwT3bGtxHQfk1pBQkJr3oqd7mwACKJ6_OyXxHIoI",
+                "employeeCountRange": {
+                    "start": 51,
+                    "end": 200
+                },
+                "followerCount": 502252,
+                "description": "At LangChain, our mission is to make intelligent agents ubiquitous. We build the foundation for agent engineering in the real world, helping developers move from prototypes to production-ready AI agents that teams can rely on. What began as widely adopted open-source tools has grown into a platform for building, evaluating, deploying, and operating agents at scale.\n\nLangChain provides the agent engineering platform and open source frameworks developers need to ship reliable agents fast.\n\nLangSmith offers observability, evaluation, and deployment for rapid iteration. Our open source frameworks, LangGraph, LangChain, and Deep Agents, help developers build agents with speed and granular control.\n\nLangSmith is trusted by leading AI teams at Zip, Vanta, Klarna, Workday, Linkedin, Cloudflare, and more.",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQGX9hmB9jDcHg/company-background_10000/B56Zys7POPK4AU-/0/1772427738036/langchain_cover?e=1775815200&v=beta&t=qfkA5Qt85m4KFfsgNYX-sHRf6PemzLlVtrBjbfRyn1g",
+                "callToActionUrl": null
+            },
+            {
+                "id": "162528",
+                "universalName": "artechllc",
+                "linkedinUrl": "https://www.linkedin.com/company/artechllc/",
+                "name": "Artech L.L.C.",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/C560BAQHhsbqTAAuwEw/company-logo_400_400/company-logo_400_400/0/1657134366069/artechllc_logo?e=1776902400&v=beta&t=quCAVUNzDIkEZm_nDKSSWZ3xTHocR9dpLEw6KzykKKs",
+                "employeeCountRange": {
+                    "start": 5001,
+                    "end": 10000
+                },
+                "followerCount": 313107,
+                "description": "Artech is the largest Women & Minority owned IT staffing firm in the US, with a footprint across the globe. With nearly three decades of experience, Artech empowers businesses through applied human intelligence and offers a spectrum of services that include Workforce Solutions (Contingent Staffing, Bulk/ Project Staffing, Master Vendor, RPO, Direct Hire and Payroll Transition) and Project-Based Solutions (Digital Experience, Technical Operations, Technical Development, Business Operations & Digital Platforms). Artech works with over 100 Fortune 500 clients across the USA, Canada, India, the Philippines, and Singapore.\n\nOur Brand Philosophy\n\nWe believe intelligence is a combination of technology and human ability translated into intelligent solutions. Today, organizations need a workforce that can provide intelligent business solutions. While talent needs opportunities to apply their intellect and progress in their career.\n\nWe empower both through applied human intelligence.\n\nFor us, intelligence is a way of life.\n\nOur Talent Promise\n\nAt Artech, we are empowering talent by connecting potential with opportunities through applied human intelligence. We empower our teams to maximize the impact of their intellect through a performance oriented, diverse, flexible, and inclusive work environment supported by our continuous learning and development focus. \n\nLed by our visionary leadership, fueled by our values, and driven by our combined intellect, our teams work with some of the largest Fortune 500 clients, defining industry benchmarks while optimizing their careers.\n\nMission\n\nArtech’s mission is to be the ecosystem connecting people, technology, and opportunities through applied human intelligence.\n\nVision\n\nTransforming our world by empowering global businesses through applied human intelligence.\n",
+                "industries": [
+                    {
+                        "id": "104",
+                        "name": "Staffing & Recruiting",
+                        "urn": "urn:li:fsd_industry:104",
+                        "title": "Staffing and Recruiting",
+                        "hierarchy": "Administrative and Support Services > Staffing and Recruiting"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQFfJrWxy27h0g/company-background_10000/B56Zzifb3WJwAU-/0/1773326418528/artechllc_cover?e=1775815200&v=beta&t=3MH83lCO-Lg3q_MuW0IKLs2I7l_WdPt3uMZL3JnUzIo",
+                "callToActionUrl": null
+            },
+            {
+                "id": "106863934",
+                "universalName": "claude",
+                "linkedinUrl": "https://www.linkedin.com/showcase/claude/",
+                "name": "Claude",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFko-zWIZk_pw/company-logo_400_400/B4EZhiRWKvHgAY-/0/1753995371543/claude_logo?e=1776902400&v=beta&t=GChkcPOP9rsy2ar62SqbMuO6lzeU9wiTxAyJUdFyZ4g",
+                "employeeCountRange": {
+                    "start": 1001,
+                    "end": 5000
+                },
+                "followerCount": 1053072,
+                "description": "Claude is an AI assistant built by Anthropic to be safe, accurate, and secure. Talk to Claude on http://claude.ai or download the app on desktop and mobile.",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQH8_-JqKaLlHA/company-background_10000/B56ZxEZAaKJIAU-/0/1770673932218/claude_cover?e=1775815200&v=beta&t=3mtrie-cLAVhFWZNkPQw9oGHkuEFOklq1oBMDp-cJCQ",
+                "callToActionUrl": null
+            },
+            {
+                "id": "205895",
+                "universalName": "quess-corp",
+                "linkedinUrl": "https://www.linkedin.com/company/quess-corp/",
+                "name": "Quess Corp Limited",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D560BAQGeN-Lp0d1f5g/company-logo_400_400/company-logo_400_400/0/1700137944315/quess_corp_logo?e=1776902400&v=beta&t=KmXmkviZEcXIj53I5wt5HjlNssDoJynSXLS0l7sanuk",
+                "employeeCountRange": {
+                    "start": 10001,
+                    "end": null
+                },
+                "followerCount": 880110,
+                "description": "Established in Bengaluru in 2007, Quess Corp Limited (BSE: 539978, NSE: QUESS) is India’s largest and a global leader in staffing and workforce solutions.\n\nPost the demerger in April 2025, Quess Corp is now positioned as a staffing company, with deep domain expertise and AI-driven digital platforms to help businesses enhance productivity and build a future-ready workforce.\n\nIts comprehensive suite of technology-enabled staffing and managed outsourcing services spans key sectors including BFSI, Retail, Telecom, Manufacturing, IT, and GCCs. Today, Quess has a workforce of over 4,80,000 employees across 8 countries and serving over 3,000 clients.\n\nQuess Corp, ranked #19 among India’s Best Workplaces & has been certified a Great Place to Work for the sixth consecutive year in 2025. Staffing Industry Analysts (SIA) has recognised Quess Corp as India’s No.1 staffing company in 2025 & 37th globally in 2024. Additionally, it became the first Indian firm to join the World Employment Confederation in 2025. In just 18 years, Quess has grown from a start-up to a trusted global workforce leader.\n\nLearn more about how we drive productivity and achieve success for our clients: https://www.quesscorp.com/\n\nFind us here:\nInstagram: https://rb.gy/xj3yd6\nTwitter: https://rb.gy/iff6tq\n.\n.\n#winningtogether ",
+                "industries": [
+                    {
+                        "id": "104",
+                        "name": "Staffing & Recruiting",
+                        "urn": "urn:li:fsd_industry:104",
+                        "title": "Staffing and Recruiting",
+                        "hierarchy": "Administrative and Support Services > Staffing and Recruiting"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQFO0ybtc_Wayw/company-background_10000/B56ZyTotdnKMAY-/0/1772003449338/quess_corp_cover?e=1775815200&v=beta&t=b0DexYo3WNvP9Rt_EE097PGivDorzTpKSWKBFn0Vy8w",
+                "callToActionUrl": null
+            },
+            {
+                "id": "87101723",
+                "universalName": "dazn-india",
+                "linkedinUrl": "https://www.linkedin.com/company/dazn-india/",
+                "name": "DAZN India",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGgA80wt7s0Ng/company-logo_400_400/company-logo_400_400/0/1660898767085?e=1776902400&v=beta&t=4OSKCN0Q9rR2nZkhtFR6qTpCm9LMADXz7HxPjcfmjIs",
+                "employeeCountRange": {
+                    "start": 1001,
+                    "end": 5000
+                },
+                "followerCount": 35846,
+                "description": "We are DAZN. We are innovators, game-changers and pioneers. Together, we bring ambition to life.\n\nWe are the digital leader in global sports media. We are home to the world’s largest, fastest-growing sports streaming service. We're using world-class technology to revolutionise the industry.\n\nAs part of our team you'll have the opportunity to make your mark and the power to make change happen. We're doing things no-one has done before, giving fans and customers access to sport anytime, anywhere.\n\nFor us, it's all about Limitless Ambition - never settling, always restless, always wanting more for our customers. We're growing fast and have made a big impact so far, and that's just the beginning. There's so much we can do. Working with us is exciting, empowering and truly global.\n \nWe are committed to fostering an inclusive environment, both inside and outside of our walls, that values equality and diversity. A place where everyone can contribute at the highest level and have their voices heard. For us, this means hiring and developing talent across all races, ethnicities, religions, age groups, sexual orientations, gender identities and abilities.",
+                "industries": [
+                    {
+                        "id": "33",
+                        "name": "Sports",
+                        "urn": "urn:li:fsd_industry:33",
+                        "title": "Spectator Sports",
+                        "hierarchy": "Entertainment Providers > Performing Arts and Spectator Sports > Spectator Sports"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQFFSeaQyEkB7Q/company-background_10000/B56ZT0ZSq7GoAY-/0/1739267059417/dazn_india_cover?e=1775815200&v=beta&t=3dadpJ6FWuzZ1F-mKyVjoXc3yIoWKSNPDr1TIV6_hB8",
+                "callToActionUrl": null
+            },
+            {
+                "id": "361348",
+                "universalName": "myntra",
+                "linkedinUrl": "https://www.linkedin.com/company/myntra/",
+                "name": "Myntra",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D560BAQHlxcq3wbl2IA/company-logo_400_400/company-logo_400_400/0/1719917177970/myntra_logo?e=1776902400&v=beta&t=B4EzHS8QUU3-R5gIrKV7nYu7QlOAwBUv1GuZN32IzjU",
+                "employeeCountRange": {
+                    "start": 1001,
+                    "end": 5000
+                },
+                "followerCount": 2468224,
+                "description": "At Myntra, we don’t just follow fashion - we define it.\n\nAs India’s leading destination for fashion, lifestyle, and beauty, we’re building at the intersection of style and technology. But beyond the 13,000+ brands and the cutting-edge tech, Myntra is defined by the people who move us forward.\n\nWe’re a community of \"Myntraites\" - self-driven creators who thrive in a non-hierarchical, fast-paced world. Here, your impact matters more than your title. We value ownership, lean into data-driven insights, and give every individual the freedom to challenge the status quo and shape their own career path.\n\nOur EVP is simple: Empowering you to fashion the future.\n\nIf you have a passion for fashion and a drive for meaningful change, you’ll fit right in.\n\nJoin the team: https://jobs.myntra.com/home\n(Please note: This is our only official careers page for all available opportunities.)\n\nBe The Trend. Be Myntra.",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D4D1BAQH9r3xRUPNP2g/company-background_10000/B4DZfjqcB0HMAY-/0/1751871244158/myntra_cover?e=1775815200&v=beta&t=vgERuJFodxnkKvtvGG-4TRXrR4PYzkRtVpQkSIwJSDw",
+                "callToActionUrl": null
+            },
+            {
+                "id": "91124629",
+                "universalName": "modmed-india",
+                "linkedinUrl": "https://www.linkedin.com/company/modmed-india/",
+                "name": "ModMed India",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D560BAQEDx2OX-2FeZw/img-crop_100/img-crop_100/0/1733954135836?e=1776902400&v=beta&t=nhpEpQDWwI02e83dp5r8pygLOk9xT190El981za5HvE",
+                "employeeCountRange": {
+                    "start": 1001,
+                    "end": 5000
+                },
+                "followerCount": 39301,
+                "description": "We're a team of bright, passionate and positive problem-solvers on a mission to place doctors and patients at the center of care through an intelligent, specialty-specific cloud platform. Our vision is a world where the software we build increases medical practice success and improves patient outcomes. Founded in 2010 by Daniel Cane and Dr. Michael Sherling, we have grown to over 1700 employees serving eleven specialties and we are just getting started! ModMed is based in Florida, USA, with offices in Santiago, Chile; Berlin, Germany; and Hyderabad, India.",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQHfQIdxFeij4g/company-background_10000/company-background_10000/0/1684523681749/modmed_india_cover?e=1775815200&v=beta&t=5BmAyEETlDtLIhiFJ1sThXVmIgMmhckv_69q47k9H8I",
+                "callToActionUrl": null
+            },
+            {
+                "id": "1377014",
+                "universalName": "freshworks-inc",
+                "linkedinUrl": "https://www.linkedin.com/company/freshworks-inc/",
+                "name": "Freshworks",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D560BAQEljjHFfEVKSQ/company-logo_400_400/B56ZeOpr0sGQAc-/0/1750444982211/freshworks_inc_logo?e=1776902400&v=beta&t=l6CasfE9vD0-BJFz0olOOYixIxrGJIjTrzA2nwjDPcg",
+                "employeeCountRange": {
+                    "start": 1001,
+                    "end": 5000
+                },
+                "followerCount": 1217252,
+                "description": "Freshworks Inc. (NASDAQ: FRSH) builds uncomplicated service software that delivers exceptional customer and employee experiences. Our enterprise-grade solutions are powerful, yet easy to use, and quick to deliver results. Our people-first approach to AI eliminates friction, making employees more effective and organizations more productive.\n\nOver 74,000 companies, including Bridgestone, New Balance, Nucor, S&P Global, and Sony Music, trust Freshworks’ customer experience (CX) and employee experience (EX) software to fuel customer loyalty and service efficiency.",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D561BAQFDaCKpz2STpQ/company-background_10000/B56ZY0i4kPGoAU-/0/1744638282657/freshworks_inc_cover?e=1775815200&v=beta&t=rr4L927Q3eSmerXOe1GVOffONJ5q8iA-f4hshnrHRPQ",
+                "callToActionUrl": null
+            },
+            {
+                "id": "68543",
+                "universalName": "fanatics-inc-",
+                "linkedinUrl": "https://www.linkedin.com/company/fanatics-inc-/",
+                "name": "Fanatics",
+                "website": null,
+                "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGxucH72bG6hw/company-logo_400_400/B4EZbPpbY8HwAY-/0/1747240466631/fanatics_inc__logo?e=1776902400&v=beta&t=Y09z6hRVFz3GS5_qswuLW91Zz8U1hKUN513gc1aUHpI",
+                "employeeCountRange": {
+                    "start": 10001,
+                    "end": null
+                },
+                "followerCount": 412661,
+                "description": "Fanatics is a leading global sports platform redefining how fans connect with the teams, players, and moments they love. Our businesses – Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, and Fanatics Studios – maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, and collect, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook, iGaming and prediction market platforms, physical and digital trading cards, live events, premium sports entertainment content, and more. Together, they form a powerful, integrated ecosystem delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players’ associations to teams, colleges, and retail partners; over 5,000 athletes and celebrities, of which 250 are exclusive; and over 2,000 retail locations, including all Lids retail stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+                "industries": [
+                    {
+                        "id": "4",
+                        "name": "Computer Software",
+                        "urn": "urn:li:fsd_industry:4",
+                        "title": "Software Development",
+                        "hierarchy": "Technology, Information and Media > Technology, Information and Internet > Software Development"
+                    }
+                ],
+                "backgroundCover": "https://media.licdn.com/dms/image/v2/D4E1BAQEZnq5Z_0KvnQ/company-background_10000/company-background_10000/0/1730919281476/fanatics_inc__cover?e=1775815200&v=beta&t=gdodAo5NS-jc2HyeH3Rgo4B_m-cwGYP3B8QPc8dcvt8",
+                "callToActionUrl": null
+            }
+        ],
+        "peopleStats": [
+            {
+                "statTitle": "Locations",
+                "values": [
+                    {
+                        "title": "India",
+                        "count": 361
+                    },
+                    {
+                        "title": "Telangana, India",
+                        "count": 312
+                    },
+                    {
+                        "title": "Greater Hyderabad Area",
+                        "count": 308
+                    },
+                    {
+                        "title": "Hyderabad",
+                        "count": 297
+                    },
+                    {
+                        "title": "United States",
+                        "count": 25
+                    },
+                    {
+                        "title": "Andhra Pradesh, India",
+                        "count": 25
+                    },
+                    {
+                        "title": "Texas, United States",
+                        "count": 11
+                    },
+                    {
+                        "title": "Maharashtra, India",
+                        "count": 9
+                    },
+                    {
+                        "title": "California, United States",
+                        "count": 8
+                    },
+                    {
+                        "title": "San Francisco Bay Area",
+                        "count": 7
+                    },
+                    {
+                        "title": "Austin, Texas Metropolitan Area",
+                        "count": 6
+                    },
+                    {
+                        "title": "Dallas-Fort Worth Metroplex",
+                        "count": 5
+                    },
+                    {
+                        "title": "Karnataka, India",
+                        "count": 4
+                    },
+                    {
+                        "title": "Tamil Nadu, India",
+                        "count": 4
+                    },
+                    {
+                        "title": "Pune Division",
+                        "count": 4
+                    }
+                ]
+            },
+            {
+                "statTitle": "School",
+                "values": [
+                    {
+                        "title": "Osmania University",
+                        "count": 15
+                    },
+                    {
+                        "title": "Jawaharlal Nehru Technological University",
+                        "count": 14
+                    },
+                    {
+                        "title": "JNTUH College of Engineering Hyderabad",
+                        "count": 6
+                    },
+                    {
+                        "title": "Sri Chaitanya College of Education",
+                        "count": 5
+                    },
+                    {
+                        "title": "Indian Institute of Technology, Madras",
+                        "count": 5
+                    },
+                    {
+                        "title": "Visvesvaraya Technological University",
+                        "count": 5
+                    },
+                    {
+                        "title": "Gudlavalleru Engineering College, Seshadri Rao Knowledge Village, Gudlavalleru, PIN-521356(CC-48)",
+                        "count": 4
+                    },
+                    {
+                        "title": "Jawaharlal Nehru Technological University, Kakinada",
+                        "count": 4
+                    },
+                    {
+                        "title": "GITAM Deemed University",
+                        "count": 4
+                    },
+                    {
+                        "title": "Birla Institute of Technology and Science, Pilani",
+                        "count": 4
+                    },
+                    {
+                        "title": "Acharya Nagarjuna University",
+                        "count": 3
+                    },
+                    {
+                        "title": "Osmania University, Hyderabad",
+                        "count": 3
+                    },
+                    {
+                        "title": "JNTUA College of Engineering, Kalikiri",
+                        "count": 3
+                    },
+                    {
+                        "title": "Vasireddy Venkatadri International Technological University",
+                        "count": 3
+                    },
+                    {
+                        "title": "Pondicherry University",
+                        "count": 3
+                    }
+                ]
+            },
+            {
+                "statTitle": "Current Function",
+                "values": [
+                    {
+                        "title": "Engineering",
+                        "count": 270
+                    },
+                    {
+                        "title": "Information Technology",
+                        "count": 35
+                    },
+                    {
+                        "title": "Human Resources",
+                        "count": 22
+                    },
+                    {
+                        "title": "Quality Assurance",
+                        "count": 15
+                    },
+                    {
+                        "title": "Business Development",
+                        "count": 15
+                    },
+                    {
+                        "title": "Arts and Design",
+                        "count": 14
+                    },
+                    {
+                        "title": "Program and Project Management",
+                        "count": 12
+                    },
+                    {
+                        "title": "Sales",
+                        "count": 9
+                    },
+                    {
+                        "title": "Marketing",
+                        "count": 8
+                    },
+                    {
+                        "title": "Operations",
+                        "count": 7
+                    },
+                    {
+                        "title": "Education",
+                        "count": 4
+                    },
+                    {
+                        "title": "Product Management",
+                        "count": 2
+                    },
+                    {
+                        "title": "Administrative",
+                        "count": 2
+                    },
+                    {
+                        "title": "Purchasing",
+                        "count": 2
+                    },
+                    {
+                        "title": "Customer Success and Support",
+                        "count": 2
+                    }
+                ]
+            },
+            {
+                "statTitle": "Skill Explicit",
+                "values": [
+                    {
+                        "title": "SQL",
+                        "count": 115
+                    },
+                    {
+                        "title": "Python (Programming Language)",
+                        "count": 114
+                    },
+                    {
+                        "title": "JavaScript",
+                        "count": 90
+                    },
+                    {
+                        "title": "Java",
+                        "count": 89
+                    },
+                    {
+                        "title": "Amazon Web Services (AWS)",
+                        "count": 87
+                    },
+                    {
+                        "title": "HTML",
+                        "count": 68
+                    },
+                    {
+                        "title": "MySQL",
+                        "count": 67
+                    },
+                    {
+                        "title": "Cascading Style Sheets (CSS)",
+                        "count": 65
+                    },
+                    {
+                        "title": "Git",
+                        "count": 65
+                    },
+                    {
+                        "title": "React.js",
+                        "count": 55
+                    },
+                    {
+                        "title": "Core Java",
+                        "count": 54
+                    },
+                    {
+                        "title": "C (Programming Language)",
+                        "count": 52
+                    },
+                    {
+                        "title": "HTML5",
+                        "count": 47
+                    },
+                    {
+                        "title": "Docker Products",
+                        "count": 41
+                    },
+                    {
+                        "title": "Software Development",
+                        "count": 38
+                    }
+                ]
+            },
+            {
+                "statTitle": "Service categories",
+                "values": [
+                    {
+                        "title": "Software Development",
+                        "count": 7
+                    },
+                    {
+                        "title": "Custom Software Development",
+                        "count": 6
+                    },
+                    {
+                        "title": "Consulting",
+                        "count": 5
+                    },
+                    {
+                        "title": "Application Development",
+                        "count": 4
+                    },
+                    {
+                        "title": "Web Development",
+                        "count": 4
+                    },
+                    {
+                        "title": "Design",
+                        "count": 3
+                    },
+                    {
+                        "title": "Information Technology",
+                        "count": 3
+                    },
+                    {
+                        "title": "IT Consulting",
+                        "count": 3
+                    },
+                    {
+                        "title": "Cloud Application Development",
+                        "count": 3
+                    },
+                    {
+                        "title": "Cloud Management",
+                        "count": 3
+                    },
+                    {
+                        "title": "Operations",
+                        "count": 3
+                    },
+                    {
+                        "title": "Healthcare Consulting",
+                        "count": 2
+                    },
+                    {
+                        "title": "Project Management",
+                        "count": 2
+                    },
+                    {
+                        "title": "Marketing",
+                        "count": 2
+                    },
+                    {
+                        "title": "Web Design",
+                        "count": 2
+                    }
+                ]
+            },
+            {
+                "statTitle": "Field of Study",
+                "values": [
+                    {
+                        "title": "Computer Science",
+                        "count": 78
+                    },
+                    {
+                        "title": "Computational Science",
+                        "count": 72
+                    },
+                    {
+                        "title": "Electrical, Electronics and Communications Engineering",
+                        "count": 45
+                    },
+                    {
+                        "title": "Mechanical Engineering",
+                        "count": 18
+                    },
+                    {
+                        "title": "Computer Engineering",
+                        "count": 17
+                    },
+                    {
+                        "title": "Information Technology",
+                        "count": 16
+                    },
+                    {
+                        "title": "Electrical and Electronics Engineering",
+                        "count": 14
+                    },
+                    {
+                        "title": "Mathematics",
+                        "count": 13
+                    },
+                    {
+                        "title": "Physics",
+                        "count": 9
+                    },
+                    {
+                        "title": "Chemistry",
+                        "count": 8
+                    },
+                    {
+                        "title": "Computer and Information Sciences and Support Services",
+                        "count": 7
+                    },
+                    {
+                        "title": "Computer Programming, Specific Applications",
+                        "count": 7
+                    },
+                    {
+                        "title": "Business/Commerce, General",
+                        "count": 7
+                    },
+                    {
+                        "title": "Electronics",
+                        "count": 7
+                    },
+                    {
+                        "title": "Statistics",
+                        "count": 6
+                    }
+                ]
+            }
+        ],
+        "originalQuery": {
+            "search": "https://www.linkedin.com/company/fission-labs/",
+            "location": "",
+            "scrapePeopleTab": "true"
+        },
+        "requestId": "4c1e1bdf-74c3-4fbc-b29e-f8f990072920"
+    }
+]

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+
+# Environment
+.env
+
+# Generated outputs
+outputs/
+
+# Old JSON prompt files (replaced by prompts/prompt.txt)
+prompts/*.json
+
+# Unused/legacy files
+get_table_data.py
+prospect_company_context.json
+seller_company_context.json
+storage_services/
